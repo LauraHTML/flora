@@ -12,6 +12,8 @@
   },
   "iconLibrary": "phosphor",
   "rtl": false,
+  "menuColor": "inverted",
+  "menuAccent": "bold",
   "aliases": {
     "components": "@/components",
     "utils": "@/lib/utils",
@@ -19,7 +21,10 @@
     "lib": "@/lib",
     "hooks": "@/hooks"
   },
-  "menuColor": "inverted",
-  "menuAccent": "bold",
-  "registries": {}
+  "registries": {
+    "@shadcnblocks": "https://shadcnblocks.com/r/{name}.json",
+    "@ss-blocks": "https://shadcnstudio.com/r/components/{name}.json",
+    "@ui-layouts": "https://ui-layouts.com/r/{name}.json",
+    "@intentui": "https://intentui.com/r/{name}"
+  }
 }
